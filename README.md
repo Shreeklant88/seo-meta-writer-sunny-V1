@@ -34,6 +34,8 @@ This tool allows digital marketers, developers, and content creators to paste th
 
 ## 🚀 How to Run Locally
 
+If you want to clone this repository and run it on your own machine, follow these steps:
+
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/Shreekant88/seo-meta-writer-sunny-V1.git
