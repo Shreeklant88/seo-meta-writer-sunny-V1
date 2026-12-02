@@ -40,3 +40,24 @@ If you want to clone this repository and run it on your own machine, follow thes
    ```bash
    git clone https://github.com/Shreekant88/seo-meta-writer-sunny-V1.git
    cd seo-meta-writer-sunny-V1
+   
+2.Set up the API Key:
+You need a free Google Gemini API key from Google AI Studio. Set it as an environment variable in your terminal:
+
+bash
+vercel env add GEMINI_API_KEY
+
+3. Run using Vercel CLI:
+
+bash
+npm i -g vercel
+vercel dev
+The app will be running at http://localhost:3000.
+
+🤝 Contributing
+Contributions, issues, and feature requests are welcome! Feel free to fork this repository and submit a pull request.
+
+📝 License
+This project is open-source and available under the MIT License.
+
+text
