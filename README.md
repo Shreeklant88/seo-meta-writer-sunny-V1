@@ -52,6 +52,7 @@ vercel env add GEMINI_API_KEY
 bash
 npm i -g vercel
 vercel dev
+
 The app will be running at http://localhost:3000.
 
 🤝 Contributing
